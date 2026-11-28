@@ -586,6 +586,7 @@ It might want to try `smartcore` or `linfa` for now.
 ## Paper
 
 - [End-to-end NLP Pipelines in Rust](https://www.aclweb.org/anthology/2020.nlposs-1.4.pdf), Proceedings of Second Workshop for NLP Open Source Software (NLP-OSS), pages 20–25 Virtual Conference, 2020/11/19, Guillaume Becquin
+- [System-0 Autonomous Mobile Agents: Sub-Second Execution via Zero-Context-Bloat Recursive Skill Crystallization and Bare-Metal On-Device Compilation](https://github.com/chongyangzhang92-hub/Sol-Next/tree/main/paper), Open-Source Research Monograph & Rust 2024 ARM64/Vulkan/NNAPI Android Agent (`Sol Next v0.1.0-beta`, Apache-2.0), 2026/11/28, Chongyang
 
 
 # How to contribute
